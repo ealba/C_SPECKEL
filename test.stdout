@@ -1,0 +1,41 @@
+# CODE: TD-WSLDA-1D
+# PROCESS ip=4 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+# VERSION: 2026.09.25
+# PROCESS ip=1 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+# PROCESS ip=6 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+# PROCESS ip=5 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+# PROCESS ip=7 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+# PROCESS ip=2 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+# API_VERSION: 20240131
+# PROCESS ip=3 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+# BUILD TIME: Nov 19 2026, 15:20:59
+# RUN TIME  : Nov 23 2026, 17:44:09
+# LATTICE: 112 x 10 x 12
+# SPACING: 1.000000 x 1.000000 x 1.000000
+# SOMETHING FUNNY FROM W-SLDA FOR A GOOD START:
+#   Science is the great antidote to the poison of enthusiasm and superstition.
+#   -- Adam Smith --
+# ENERGY DENSITY FUNCTIONAL: SLDA
+# INTEGRATION SCHEME: AB5AM5
+# MPI EXCHANGE PACKAGE SIZE=0.007 MB [8]
+# EXECUTING `assign_deviceid_to_mpi_process` TO GET GPUS DISTRIBUTION ACROSS THE SYSTEM
+# PROCESS ip=0 RUNNING ON NODE node2064.grid4cern.if.pw.edu.pl USES device-id=0
+==========================================================================
+WSLDA ERROR DESCRIPTION:
+	This error does not have description.
+IF THIS INFORMATION IS NOT SUFFICIENT TO SOLVE YOUR PROBLEM
+==========================================================================
+	Check wiki pages: https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/home
+	Ask for help WSLDA developers:
+		using Issues reporting system: https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/issues
+WSLDA ERROR DESCRIPTION:
+		or by e-mail: wslda@fizyka.pw.edu.pl
+	This error does not have description.
+IF THIS INFORMATION IS NOT SUFFICIENT TO SOLVE YOUR PROBLEM
+	Check wiki pages: https://gitlab.fizyka.pw.edu.pl/wtools/wslda/-/wikis/home
+	Ask for help WSLDA developers:
+==========================================================================
+==========================================================================
+==========================================================================
+WSLDA ERROR DESCRIPTION:
+WSLDA ERROR DESCRIPTION:
