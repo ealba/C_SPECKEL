@@ -27,12 +27,6 @@ extern "C" void process_params(double *params, double *kF, double *mu, size_t ex
     if(input->akF!=0.0) input->sclgth = input->akF/kF[0];
 
 
-
-    double eF=kF[0]*kF[0]/2.0;
-    params[0]/=eF;
-    params[20]*=2.0*kF[0]/DX; // change from correlation length to padding factor
-
-
 }   
 
 /** 
@@ -278,6 +272,12 @@ extern "C" size_t get_extra_data_size(double *params)
  * */
 extern "C" int load_extra_data(size_t extra_data_size, void *extra_data, double *params)
 {
+
+    double kF = 1.0; // I know it apriori this is ***HARD CODED***, SO CHANGE IT IF FOR EVERY REALIZATION
+    double eF = kF*kF/2.0;
+    params[0]  =  params[0]*eF;
+    params[20] = 2.0*params[20]/(kF*DX); // change from correlation length to padding factor
+    
     if (extra_data == NULL || extra_data_size != (size_t)NX * sizeof(double)) {
         fprintf(stderr, "speckle: invalid extra_data buffer\n");
         return SPECKLE_INVALID_ARGUMENT;
