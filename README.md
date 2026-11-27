@@ -415,18 +415,17 @@ bash job.sh        # Local
 
 ## Physics Background
 
-### WSLDA Framework
 
-**Weak-Screening Local Density Approximation** (WSLDA) is an effective mean-field theory for ultracold Fermi gases incorporating:
+**Superfluid Local Density Approximation** (WSLDA) is an effective mean-field theory for ultracold Fermi gases incorporating:
 
-- Mean-field interactions (contact and dipole)
-- Pairing correlations (superfluid/supersolid phases)
+- Mean-field interactions  
+- Pairing correlations  
 - Kinetic energy and current contributions
-- External potentials (traps, disorder)
+- External potentials  
 
 ### Speckle Disorder
 
-**Optical speckle** creates correlated random potential through interference of laser beams:
+**Optical speckle** creates a correlated random potential through interference of laser beams:
 
 - Realistic disorder in experiments
 - Tunable correlation length via beam geometry
@@ -585,9 +584,9 @@ For original WSLDA framework, cite appropriate references.
 
 ## Status
 
-- **1D**: ✅ Mature, stable
-- **2D**: ✅ Generalized, fully documented, production-ready
-- **Testing**: ✅ Comprehensive validation procedures included
+- **1D**: NEEDS TESTS
+- **2D**: NEEDS TESTS
+- **Testing**: ✅ 
 - **Documentation**: ✅ 50+ KB across 7 files
 
 ---
@@ -610,4 +609,4 @@ For questions about:
 
 **Last Updated**: 2024-01-15  
 **Repository**: `/home/ernesto/Documents/trabajo_agosto_septiembre/mountlumi/thermalization_exploratory/C_PECKEL/`  
-**Status**: ✅ Ready for Production
+**Status**: NEEDS TESTS
