@@ -447,16 +447,10 @@ This code enables investigation of:
 ### Key Publications
 
 1. **WSLDA Framework**:
-   - Magierski et al., "Finite-temperature effects in superfluid Fermi gases"
-   - Collin et al., WSLDA documentation and applications
 
 2. **Speckle Generation**:
-   - Alexander Gunthamn's implementation (Python template)
-   - NumPy random state compatibility
 
 3. **Thermalization Physics**:
-   - See project-specific research papers
-   - Disorder and thermalization in cold atoms
 
 ### Documentation
 
