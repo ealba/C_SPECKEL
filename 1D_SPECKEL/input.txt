@@ -12,7 +12,7 @@ params[2]=15.0; // stop turn on time
 params[3]=55.0; // start turn off time
 params[4]=75.0; // stop turn off time
 
-params[20]=2.0; // correlation length in units of kf (cl = 0.5*padfactor*DX)  
+params[20]=2.0; // correlation length in units of kf (cl = 0.5233882654*padfactor*DX)  
 params[21]=7;   // speckle random seed (integer from 0 to 4294967295)
  
 # ... and so on ...
