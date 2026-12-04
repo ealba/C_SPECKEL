@@ -288,7 +288,7 @@ extern "C" int load_extra_data(size_t extra_data_size, void *extra_data, double 
     
 #if CODEDIM == 1
     // 1D case: use existing speckle_profile function for 1D FFT
-    params[20] = 2.0*params[20]/(kF*DX); // change from correlation length to padding factor
+    params[20] = 1.910627475*params[20]/(kF*DX); // change from correlation length to padding factor
     
     if (extra_data == NULL || extra_data_size != (size_t)NX * sizeof(double)) {
         fprintf(stderr, "speckle: invalid extra_data buffer\n");
@@ -319,7 +319,7 @@ extern "C" int load_extra_data(size_t extra_data_size, void *extra_data, double 
 
 #elif CODEDIM == 2
     // 2D case: use speckle_profile_2d function for 2D FFT
-    params[20] = 2.0*params[20]/(kF*DX); // change from correlation length to padding factor (x-direction)
+    params[20] = 1.910627475*params[20]/(kF*DX); // change from correlation length to padding factor (x-direction)
     // For 2D, params[21] stores padding factor for y-direction
     // params[22] stores seed for 2D generation
     
