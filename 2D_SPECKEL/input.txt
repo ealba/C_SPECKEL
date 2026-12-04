@@ -5,10 +5,21 @@
 # See: Wiki -> User defined parameters
 # Data flow: [Read params from input file] -> [execute process_params( )] -> [pass params to functions]
 #
-# params0                 0.0 # value of the params[0]
-# params[1]               0.0 # value of the params[1]
-# params[2]     =        0.0; # value of the params[2]
-# ... and so on ...
+
+
+params[0]=0.01;  // amplitude of the speckeling [eF]
+params[1]=5.0;  // start turn on time
+params[2]=15.0; // stop turn on time
+params[3]=55.0; // start turn off time
+params[4]=75.0; // stop turn off time
+
+params[20]=0.1; // correlation length of the speckeling [1/kf]
+
+
+
+
+
+
 # ... if you need pass string parameter...
 # strings0           aaa # accessible via (global) variable strings[0]
 # strings[1]   =    "bbb"; # accessible via (global) variable strings[1]
